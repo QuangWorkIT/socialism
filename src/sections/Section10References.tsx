@@ -141,9 +141,6 @@ export const Section10References: React.FC = () => {
           <Heart className="w-5 h-5 text-burgundy fill-burgundy" />
           <span>Xin cảm ơn cô và các bạn đã lắng nghe</span>
         </div>
-        <p className="text-xs text-academic-gray mt-1 font-mono">
-          TRẦN TRỌNG NGHĨA KHOA HỌC & LÝ LUẬN CHÍNH TRỊ
-        </p>
       </motion.div>
     </section>
   );
