@@ -32,16 +32,16 @@ export const SECTIONS: SectionMeta[] = [
   {
     id: 5,
     chapter: "CHƯƠNG 3 — CHỦ NGHĨA XÃ HỘI KHOA HỌC",
-    shortTitle: "Bỏ qua chế độ TBCN",
-    fullTitle: "“BỎ QUA CHẾ ĐỘ TBCN” NGHĨA LÀ GÌ?",
-    durationMinutes: 3,
+    shortTitle: "Tư tưởng Lênin",
+    fullTitle: "VÌ SAO LÊNIN NÓI PHẢI “BẮC NHỮNG CHIẾC CẦU NHỎ VỮNG CHẮC”?",
+    durationMinutes: 2.5,
   },
   {
     id: 6,
     chapter: "CHƯƠNG 3 — CHỦ NGHĨA XÃ HỘI KHOA HỌC",
-    shortTitle: "Tư tưởng Lênin",
-    fullTitle: "VÌ SAO LÊNIN NÓI PHẢI “BẮC NHỮNG CHIẾC CẦU NHỎ VỮNG CHẮC”?",
-    durationMinutes: 2.5,
+    shortTitle: "Bỏ qua chế độ TBCN",
+    fullTitle: "“BỎ QUA CHẾ ĐỘ TBCN” NGHĨA LÀ GÌ?",
+    durationMinutes: 3,
   },
   {
     id: 7,

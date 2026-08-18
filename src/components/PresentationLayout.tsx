@@ -54,8 +54,8 @@ export const PresentationLayout: React.FC = () => {
         <Section02Problem />
         <Section03Transition />
         <Section04VietnamContext />
-        <Section05SkipCapitalism />
         <Section06LeninBridge />
+        <Section05SkipCapitalism />
         <Section07ProductionRelations />
         <Section08DoiMoi />
         <Section09Conclusion />

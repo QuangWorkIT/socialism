@@ -6,11 +6,11 @@ import { XSquare, CheckSquare, Sparkles } from 'lucide-react';
 export const Section05SkipCapitalism: React.FC = () => {
   return (
     <section
-      id="section-5"
+      id="section-6"
       className="presentation-section flex flex-col justify-center p-6 md:p-12 lg:p-16 max-w-7xl mx-auto pt-24 pb-20"
     >
       <SectionTitle
-        sectionNumber={5}
+        sectionNumber={6}
         categoryTag="BẢN CHẤT LÝ LUẬN KHOA HỌC"
         title="“BỎ QUA CHẾ ĐỘ TBCN” NGHĨA LÀ GÌ?"
         subtitle="Phân định khoa học giữa việc phủ định quan hệ bóc lột với việc kế thừa thành tựu văn minh nhân loại."

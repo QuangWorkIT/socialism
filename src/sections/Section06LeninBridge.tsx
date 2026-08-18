@@ -16,11 +16,11 @@ export const Section06LeninBridge: React.FC = () => {
 
   return (
     <section
-      id="section-6"
+      id="section-5"
       className="presentation-section flex flex-col justify-center p-6 md:p-12 lg:p-16 max-w-7xl mx-auto pt-24 pb-20"
     >
       <SectionTitle
-        sectionNumber={6}
+        sectionNumber={5}
         categoryTag="TƯ TƯỞNG LÊNIN"
         title="VÌ SAO LÊNIN NÓI PHẢI “BẮC NHỮNG CHIẾC CẦU NHỎ VỮNG CHẮC”?"
         subtitle="Lý luận về các nấc thang trung gian và chủ nghĩa tư bản nhà nước trong thời kỳ quá độ."
