@@ -2,7 +2,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { SectionTitle } from '../components/SectionTitle';
 import { QuoteBlock } from '../components/QuoteBlock';
-import { ArrowRight, Layers } from 'lucide-react';
+import { ArrowRight, Layers, Sprout, GitFork, AlertTriangle, CheckCircle2 } from 'lucide-react';
 
 export const Section06LeninBridge: React.FC = () => {
   const bridgeSteps = [
@@ -12,6 +12,33 @@ export const Section06LeninBridge: React.FC = () => {
     { title: "PHÁT TRIỂN LỰC LƯỢNG SẢN XUẤT", desc: "Hiện đại hóa công nghệ", bg: "bg-paper" },
     { title: "CƠ SỞ VẬT CHẤT – KỸ THUẬT", desc: "Tạo tiền đề vững chắc", bg: "bg-paper" },
     { title: "CHỦ NGHĨA XÃ HỘI", desc: "Mục tiêu định hướng", bg: "bg-burgundy text-white" },
+  ];
+
+  const vietnamContextExamples = [
+    {
+      icon: Sprout,
+      title: "1. Nông nghiệp nghèo nàn, lạc hậu",
+      quote: "“Trong nông nghiệp thì sản xuất nhỏ chiếm đại bộ phận, kỹ thuật canh tác vô cùng lạc hậu. Công nghiệp thì rất nhỏ bé và lẻ tẻ”",
+      analysis: "Bức tranh điển hình của một \"nước tiểu nông\" mà Lênin chỉ ra, đòi hỏi các bước đi trung gian thích hợp thay vì chủ quan nóng vội.",
+      highlightBg: "border-l-burgundy bg-paper-light",
+      badgeColor: "bg-burgundy/10 text-burgundy border-burgundy/20"
+    },
+    {
+      icon: GitFork,
+      title: "2. Đất nước bị chia cắt (1954 – 1975)",
+      desc: "Miền Bắc bắt đầu quá độ lên CNXH, vừa xây dựng KT-XH vừa làm hậu phương cho miền Nam. Trong khi miền Nam đấu tranh chống chế độ lệ thuộc, không cùng lúc bước vào xây dựng CNXH như miền Bắc.",
+      analysis: "Sự không đồng bộ về hoàn cảnh hai miền đòi hỏi chính sách quá độ phải linh hoạt và vững chắc.",
+      highlightBg: "border-l-ochre bg-paper-light",
+      badgeColor: "bg-ochre/10 text-ochre-dark border-ochre/20"
+    },
+    {
+      icon: AlertTriangle,
+      title: "3. Hậu quả chiến tranh tàn khốc",
+      desc: "30 năm chiến tranh (1945 – 1975), >15 triệu tấn bom mìn vật liệu nổ; 5,6 triệu ha đất bị ô nhiễm bom mìn (~17,71% diện tích đất tự nhiên).",
+      analysis: "Tiềm lực và LLSX bị tàn phá nặng nề, bắt buộc phải dùng các hình thức kinh tế trung gian để phục hồi năng lực sản xuất.",
+      highlightBg: "border-l-burgundy bg-paper-light",
+      badgeColor: "bg-burgundy/10 text-burgundy border-burgundy/20"
+    }
   ];
 
   return (
@@ -48,7 +75,7 @@ export const Section06LeninBridge: React.FC = () => {
               initial={{ opacity: 0, y: 15 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              transition={{ duration: 0.4, delay: idx * 0.15 }}
+              transition={{ duration: 0.4, delay: idx * 0.1 }}
               className="relative flex flex-col justify-between"
             >
               <div className={`p-4 rounded-xl border border-academic-border/70 shadow-sm h-full flex flex-col justify-between ${step.bg}`}>
@@ -82,13 +109,89 @@ export const Section06LeninBridge: React.FC = () => {
         initial={{ opacity: 0, y: 10 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true }}
-        transition={{ duration: 0.5, delay: 0.8 }}
-        className="p-4 bg-ochre/10 border-l-4 border-l-ochre rounded-r-lg text-xs md:text-sm font-semibold text-charcoal flex items-center justify-between"
+        transition={{ duration: 0.5, delay: 0.5 }}
+        className="p-4 bg-ochre/10 border-l-4 border-l-ochre rounded-r-lg text-xs md:text-sm font-semibold text-charcoal flex items-center justify-between mb-10"
       >
         <span>
           <strong className="text-ochre-dark uppercase font-mono mr-2">NHẬN THỨC CỐT LÕI:</strong>
           Chủ nghĩa tư bản nhà nước là một hình thức kinh tế trung gian cần thiết trong thời kỳ quá độ, không phải là mục tiêu cuối cùng.
         </span>
+      </motion.div>
+
+      {/* VIETNAM REAL-WORLD EXAMPLES SECTION (EXPLAINING LENIN'S QUOTE) */}
+      <motion.div
+        initial={{ opacity: 0, y: 20 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true }}
+        transition={{ duration: 0.6 }}
+        className="bg-paper border-2 border-burgundy/30 rounded-2xl p-6 md:p-8 shadow-academic"
+      >
+        <div className="flex items-center space-x-3 mb-6 border-b border-academic-border pb-4">
+          <div className="p-2.5 bg-burgundy text-white rounded-lg shadow-sm">
+            <CheckCircle2 className="w-6 h-6" />
+          </div>
+          <div>
+            <span className="text-xs font-mono font-bold text-burgundy uppercase tracking-wider block">
+              MINH CHỨNG THỰC TIỄN
+            </span>
+            <h3 className="text-lg md:text-xl font-bold font-sans text-charcoal uppercase">
+              Hoàn cảnh ở Việt Nam
+            </h3>
+          </div>
+        </div>
+
+        <p className="text-xs md:text-sm text-academic-gray mb-6 italic">
+          Việt Nam bước vào thời kỳ quá độ lên CNXH trong hoàn cảnh đặc thù, là minh chứng thực tiễn làm rõ vì sao phải “bắc những chiếc cầu nhỏ vững chắc”:
+        </p>
+
+        {/* 3 Context Cards Grid */}
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-6">
+          {vietnamContextExamples.map((item, idx) => {
+            const IconComponent = item.icon;
+            return (
+              <motion.div
+                key={idx}
+                initial={{ opacity: 0, y: 15 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.5, delay: idx * 0.15 }}
+                className={`border-l-4 ${item.highlightBg} border-y border-r border-academic-border p-5 rounded-xl flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow`}
+              >
+                <div>
+                  <div className="flex items-center space-x-2.5 mb-3">
+                    <div className={`p-2 rounded-md ${item.badgeColor}`}>
+                      <IconComponent className="w-4 h-4" />
+                    </div>
+                    <h4 className="font-bold font-sans text-sm md:text-base text-charcoal uppercase">
+                      {item.title}
+                    </h4>
+                  </div>
+
+                  {item.quote ? (
+                    <blockquote className="text-xs font-serif italic text-burgundy bg-burgundy/5 p-3 rounded border-l-2 border-burgundy mb-3 leading-relaxed">
+                      {item.quote}
+                    </blockquote>
+                  ) : (
+                    <p className="text-xs font-sans text-charcoal mb-3 leading-relaxed">
+                      {item.desc}
+                    </p>
+                  )}
+                </div>
+
+                <div className="pt-3 border-t border-academic-border/60 text-[11px] text-academic-gray">
+                  <strong className="text-charcoal block font-mono uppercase mb-0.5">Ý NGHĨA GIẢI THÍCH:</strong>
+                  {item.analysis}
+                </div>
+              </motion.div>
+            );
+          })}
+        </div>
+
+        {/* Summary takeaway block */}
+        <div className="p-4 bg-burgundy/10 border border-burgundy/30 rounded-xl text-xs md:text-sm text-charcoal leading-relaxed font-sans">
+          <strong className="text-burgundy uppercase font-mono mr-1">TỔNG KẾT THỰC TIỄN:</strong>
+          Hoàn cảnh lịch sử xuất phát điểm của Việt Nam đòi hỏi con đường quá độ gián tiếp phải đi xuyên qua những nấc thang trung gian. Việc vận dụng tư tưởng Lênin — <strong className="text-burgundy font-serif">“bắc những chiếc cầu nhỏ vững chắc”</strong> — đã giúp Việt Nam phát triển lực lượng sản xuất, từng bước tạo dựng tiền đề vững chắc đi lên CNXH.
+        </div>
       </motion.div>
     </section>
   );

@@ -34,10 +34,10 @@ export const OverviewModal: React.FC<OverviewModalProps> = ({
         <div className="mb-6 border-b border-academic-border pb-4">
           <div className="flex items-center space-x-2 text-xs font-mono font-semibold uppercase text-burgundy tracking-wider">
             <BookOpen className="w-4 h-4" />
-            <span>CẤU TRÚC BÀI THUYẾT TRÌNH (9 PHẦN)</span>
+            <span>CẤU TRÚC BÀI THUYẾT TRÌNH (10 PHẦN)</span>
           </div>
           <h3 className="text-xl md:text-2xl font-bold font-sans text-charcoal mt-1">
-            Mục lục bài thuyết trình 20 phút
+            Mục lục bài thuyết trình
           </h3>
           <p className="text-xs text-academic-gray mt-1">
             Bấm chọn bất kỳ phần nào để di chuyển ngay tới trang thuyết trình đó.
