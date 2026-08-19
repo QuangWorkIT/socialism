@@ -43,7 +43,7 @@ export const SectionTitle: React.FC<SectionTitleProps> = ({
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true }}
         transition={{ duration: 0.6, delay: 0.1 }}
-        className="text-2xl md:text-4xl lg:text-5xl mt-8 font-extrabold text-charcoal font-sans tracking-tight leading-normal uppercase"
+        className="text-2xl md:text-4xl lg:text-5xl lg:leading-snug mt-8 font-extrabold text-charcoal font-sans tracking-tight leading-normal uppercase"
       >
         {title}
       </motion.h2>

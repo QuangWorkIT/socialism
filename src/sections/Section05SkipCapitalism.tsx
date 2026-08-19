@@ -1,7 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { SectionTitle } from '../components/SectionTitle';
-import { XSquare, CheckSquare, Sparkles } from 'lucide-react';
+import { XSquare, CheckSquare } from 'lucide-react';
 
 export const Section05SkipCapitalism: React.FC = () => {
   return (
@@ -74,23 +74,51 @@ export const Section05SkipCapitalism: React.FC = () => {
             CÁC YẾU TỐ PHẢI BỎ QUA:
           </h3>
 
-          <ul className="space-y-4 font-sans text-sm text-charcoal">
-            <li className="p-3 bg-paper border border-academic-border/60 rounded flex items-start space-x-3">
-              <span className="w-2 h-2 rounded-full bg-burgundy mt-1.5 flex-shrink-0" />
-              <div>
-                <strong className="block font-bold">Không xác lập vị trí thống trị của Quan hệ sản xuất TBCN</strong>
-                <span className="text-xs text-academic-gray">Không để quan hệ bóc lột lao động làm thuê giữ vai trò chủ đạo toàn bộ nền kinh tế.</span>
+          <div className="flex flex-col space-y-3">
+            {/* Card 1: Quan hệ sản xuất */}
+            <div className="flex items-center space-x-3.5 p-3 rounded-xl bg-paper border border-academic-border/70 hover:border-burgundy/50 shadow-sm transition-all group">
+              <div className="w-24 h-16 sm:w-28 sm:h-20 rounded-lg overflow-hidden flex-shrink-0 border border-academic-border/60 bg-paper-dark">
+                <img
+                  src="/quan_he.png"
+                  alt="Quan hệ sản xuất TBCN"
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
               </div>
-            </li>
+              <div>
+                <span className="text-[10px] font-mono font-bold text-burgundy uppercase tracking-wider block mb-0.5">
+                  1. QUAN HỆ SẢN XUẤT TBCN
+                </span>
+                <h4 className="font-bold text-xs sm:text-sm text-charcoal uppercase leading-snug">
+                  Không xác lập vị trí thống trị của QHSX TBCN
+                </h4>
+                <p className="text-[11px] text-academic-gray mt-1 leading-normal">
+                  Không để quan hệ bóc lột lao động làm thuê giữ vai trò chủ đạo toàn bộ nền kinh tế.
+                </p>
+              </div>
+            </div>
 
-            <li className="p-3 bg-paper border border-academic-border/60 rounded flex items-start space-x-3">
-              <span className="w-2 h-2 rounded-full bg-burgundy mt-1.5 flex-shrink-0" />
-              <div>
-                <strong className="block font-bold">Không xác lập Kiến trúc thượng tầng TBCN</strong>
-                <span className="text-xs text-academic-gray">Phủ định thể chế chính trị và tư tưởng phục vụ cho quyền lợi của giai cấp tư sản.</span>
+            {/* Card 2: Kiến trúc thượng tầng */}
+            <div className="flex items-center space-x-3.5 p-3 rounded-xl bg-paper border border-academic-border/70 hover:border-burgundy/50 shadow-sm transition-all group">
+              <div className="w-24 h-16 sm:w-28 sm:h-20 rounded-lg overflow-hidden flex-shrink-0 border border-academic-border/60 bg-paper-dark">
+                <img
+                  src="/kien_truc.jpg"
+                  alt="Kiến trúc thượng tầng TBCN"
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
               </div>
-            </li>
-          </ul>
+              <div>
+                <span className="text-[10px] font-mono font-bold text-burgundy uppercase tracking-wider block mb-0.5">
+                  2. KIẾN TRÚC THƯỢNG TẦNG TBCN
+                </span>
+                <h4 className="font-bold text-xs sm:text-sm text-charcoal uppercase leading-snug">
+                  Không xác lập Kiến trúc thượng tầng TBCN
+                </h4>
+                <p className="text-[11px] text-academic-gray mt-1 leading-normal">
+                  Phủ định thể chế chính trị và tư tưởng phục vụ cho quyền lợi của giai cấp tư sản.
+                </p>
+              </div>
+            </div>
+          </div>
         </motion.div>
 
         {/* RIGHT SIDE: KHÔNG BỎ QUA */}
@@ -110,20 +138,73 @@ export const Section05SkipCapitalism: React.FC = () => {
             THÀNH TỰU BẮC CẦU KẾ THỪA:
           </h3>
 
-          <div className="grid grid-cols-2 gap-3 font-sans text-xs md:text-sm font-semibold">
-            {[
-              "Khoa học tiên tiến",
-              "Công nghệ hiện đại",
-              "Kỹ thuật sản xuất",
-              "Kinh nghiệm quản lý",
-              "Tổ chức sản xuất",
-              "Văn minh nhân loại"
-            ].map((item, idx) => (
-              <div key={idx} className="p-3 bg-ochre/10 border border-ochre/20 rounded flex items-center space-x-2 text-charcoal">
-                <Sparkles className="w-3.5 h-3.5 text-ochre flex-shrink-0" />
-                <span>{item}</span>
+          {/* 3 Featured Image Row Cards */}
+          <div className="flex flex-col space-y-3">
+            {/* Card 1 */}
+            <div className="flex items-center space-x-3.5 p-3 rounded-xl bg-paper border border-academic-border/70 hover:border-ochre/50 shadow-sm transition-all group">
+              <div className="w-24 h-16 sm:w-28 sm:h-20 rounded-lg overflow-hidden flex-shrink-0 border border-academic-border/60 bg-paper-dark">
+                <img
+                  src="/khoa_hoc.jpg"
+                  alt="Khoa học & Công nghệ"
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
               </div>
-            ))}
+              <div>
+                <span className="text-[10px] font-mono font-bold text-ochre uppercase tracking-wider block mb-0.5">
+                  1. KHOA HỌC & CÔNG NGHỆ
+                </span>
+                <h4 className="font-bold text-xs sm:text-sm text-charcoal uppercase leading-snug">
+                  Khoa học tiên tiến & Công nghệ hiện đại
+                </h4>
+                <p className="text-[11px] text-academic-gray mt-1 leading-normal">
+                  Tiếp thu các phát minh khoa học, công nghệ tự động hóa và tri thức tiên tiến.
+                </p>
+              </div>
+            </div>
+
+            {/* Card 2 */}
+            <div className="flex items-center space-x-3.5 p-3 rounded-xl bg-paper border border-academic-border/70 hover:border-ochre/50 shadow-sm transition-all group">
+              <div className="w-24 h-16 sm:w-28 sm:h-20 rounded-lg overflow-hidden flex-shrink-0 border border-academic-border/60 bg-paper-dark">
+                <img
+                  src="/san_xuat.jpg"
+                  alt="Sản xuất & Quản lý"
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+              </div>
+              <div>
+                <span className="text-[10px] font-mono font-bold text-ochre uppercase tracking-wider block mb-0.5">
+                  2. SẢN XUẤT & QUẢN LÝ
+                </span>
+                <h4 className="font-bold text-xs sm:text-sm text-charcoal uppercase leading-snug">
+                  Kỹ thuật & Kinh nghiệm quản lý
+                </h4>
+                <p className="text-[11px] text-academic-gray mt-1 leading-normal">
+                  Vận hành lực lượng sản xuất hiện đại, phương thức tổ chức và quản trị tiên tiến.
+                </p>
+              </div>
+            </div>
+
+            {/* Card 3 */}
+            <div className="flex items-center space-x-3.5 p-3 rounded-xl bg-paper border border-academic-border/70 hover:border-ochre/50 shadow-sm transition-all group">
+              <div className="w-24 h-16 sm:w-28 sm:h-20 rounded-lg overflow-hidden flex-shrink-0 border border-academic-border/60 bg-paper-dark">
+                <img
+                  src="/van_minh.webp"
+                  alt="Văn minh nhân loại"
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+              </div>
+              <div>
+                <span className="text-[10px] font-mono font-bold text-ochre uppercase tracking-wider block mb-0.5">
+                  3. VĂN MINH NHÂN LOẠI
+                </span>
+                <h4 className="font-bold text-xs sm:text-sm text-charcoal uppercase leading-snug">
+                  Giá trị văn minh & Thành tựu xã hội
+                </h4>
+                <p className="text-[11px] text-academic-gray mt-1 leading-normal">
+                  Kế thừa thành tựu phát triển xã hội, văn hóa và văn minh mà loài người tạo ra.
+                </p>
+              </div>
+            </div>
           </div>
         </motion.div>
 
