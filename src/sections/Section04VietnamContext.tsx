@@ -1,8 +1,6 @@
 import React from 'react';
-import { motion } from 'framer-motion';
 import { SectionTitle } from '../components/SectionTitle';
 import { ConceptCard } from '../components/ConceptCard';
-import { ArrowRight, AlertCircle } from 'lucide-react';
 
 export const Section04VietnamContext: React.FC = () => {
   return (
@@ -14,7 +12,7 @@ export const Section04VietnamContext: React.FC = () => {
         sectionNumber={4}
         categoryTag="THỰC TIỄN VIỆT NAM"
         title="VIỆT NAM BƯỚC VÀO THỜI KỲ QUÁ ĐỘ VỚI ĐIỂM XUẤT PHÁT THẤP"
-        subtitle="Ba đặc trưng nền tảng chi phối quy luật và tốc độ bước đi của thời kỳ quá độ tại Việt Nam."
+        subtitle="Đặc trưng nền tảng chi phối quy luật và tốc độ bước đi của thời kỳ quá độ tại Việt Nam."
       />
 
       {/* 3 Minimal Cards Grid */}
@@ -43,37 +41,6 @@ export const Section04VietnamContext: React.FC = () => {
           delay={0.3}
         />
       </div>
-
-      {/* Bottom Synthesis Path */}
-      <motion.div
-        initial={{ opacity: 0, y: 20 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true }}
-        transition={{ duration: 0.6, delay: 0.4 }}
-        className="p-6 bg-paper-light border-2 border-burgundy/40 rounded-xl shadow-academic flex flex-col md:flex-row items-center justify-between gap-6"
-      >
-        <div className="flex items-center space-x-4">
-          <div className="p-3 bg-burgundy/10 rounded-full text-burgundy flex-shrink-0">
-            <AlertCircle className="w-6 h-6" />
-          </div>
-          <div>
-            <span className="text-xs font-mono font-bold text-burgundy uppercase block mb-1">
-              RÚT RA KẾT LUẬN QUY LUẬT
-            </span>
-            <h4 className="text-lg md:text-xl font-bold font-sans text-charcoal uppercase">
-              XUẤT PHÁT ĐIỂM THẤP
-            </h4>
-          </div>
-        </div>
-
-        <div className="hidden md:flex items-center text-ochre">
-          <ArrowRight className="w-8 h-8" />
-        </div>
-
-        <div className="bg-burgundy text-white p-4 rounded-lg text-center font-extrabold font-sans text-sm md:text-base tracking-wide uppercase w-full md:w-auto">
-          KHÔNG THỂ “NHẢY CÓC” MỌI QUÁ TRÌNH PHÁT TRIỂN
-        </div>
-      </motion.div>
     </section>
   );
 };

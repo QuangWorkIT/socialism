@@ -12,6 +12,7 @@ export interface TimelineEvent {
   subtitle: string;
   description: string;
   keyOutcome: string;
+  image?: string;
 }
 
 export interface ConceptCardData {

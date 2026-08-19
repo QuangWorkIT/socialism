@@ -129,6 +129,7 @@ export const DOI_MOI_TIMELINE: TimelineEvent[] = [
     year: "1986",
     title: "ĐẠI HỘI VI",
     subtitle: "Khởi đầu công cuộc Đổi mới",
+    image: "/dai_hoi_VI.jpg",
     description: "Nhìn thẳng vào sự thật, đánh giá đúng sự thật. Đổi mới tư duy kinh tế, điều chỉnh cơ cấu đầu tư và quan hệ sản xuất.",
     keyOutcome: "Chính thức khởi xướng công cuộc Đổi mới đất nước toàn diện."
   },
@@ -136,6 +137,7 @@ export const DOI_MOI_TIMELINE: TimelineEvent[] = [
     year: "1991",
     title: "ĐẠI HỘI VII",
     subtitle: "Thông qua Cương lĩnh 1991",
+    image: "/dai_hoi_VII.jpg",
     description: "Thông qua Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên CNXH. Khẳng định phát triển nền kinh tế hàng hóa nhiều thành phần.",
     keyOutcome: "Xác định rõ mô hình và con đường quá độ phù hợp với điều kiện Việt Nam."
   },
@@ -143,6 +145,7 @@ export const DOI_MOI_TIMELINE: TimelineEvent[] = [
     year: "1996",
     title: "ĐẠI HỘI VIII",
     subtitle: "Đẩy mạnh CNH - HĐH",
+    image: "/dai_hoi_VIII.png",
     description: "Hoàn thiện đường lối kinh tế. Đưa đất nước chuyển sang thời kỳ mới: đẩy mạnh công nghiệp hóa, hiện đại hóa.",
     keyOutcome: "Kết hợp sức mạnh dân tộc với sức mạnh thời đại, ứng dụng khoa học kỹ thuật."
   },
@@ -150,6 +153,7 @@ export const DOI_MOI_TIMELINE: TimelineEvent[] = [
     year: "2001",
     title: "ĐẠI HỘI IX",
     subtitle: "Kinh tế thị trường định hướng XHCN",
+    image: "/dai_hoi_IX.jpg",
     description: "Xác định mô hình kinh tế tổng quát trong thời kỳ quá độ: Nền kinh tế thị trường định hướng xã hội chủ nghĩa.",
     keyOutcome: "Sử dụng kinh tế thị trường như phương tiện phát triển LLSX."
   }
